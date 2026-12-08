@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.mid
+*.midi
+*.mp3
+*.wav
+*.mp4
+*.ogg
+*.png
+*.sf2
+.DS_Store
+Thumbs.db
